@@ -1,0 +1,57 @@
+{
+  "titulo": "🏆 TOP 8 del Mundial 2026: ¿Quién es el favorito?",
+  "subtitulo": "Sorpresas, potencias y un anfitrión que ilusiona. ¿Quién levantará la Copa?",
+  "fecha": "sábado, 28 de noviembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "España",
+      "detalle": "3 ganados | 9-1 GF/GC",
+      "descripcion": "Posesión abrumadora y velocidad extrema por bandas con Lamine Yamal y Nico Williams."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Argentina",
+      "detalle": "2 ganados | 5-2 GF/GC",
+      "descripcion": "Solidez defensiva y transiciones mortales; Lautaro y Julián lideran el ataque."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Francia",
+      "detalle": "3 ganados | 8-3 GF/GC",
+      "descripcion": "Físico, técnica y Mbappé desequilibrando; el equipo más completo del torneo."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Brasil",
+      "detalle": "3 ganados | 10-2 GF/GC",
+      "descripcion": "Samba ofensiva desbordante; Vinícius Jr. es la figura y Endrick rompe redes."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Inglaterra",
+      "detalle": "2 ganados | 7-3 GF/GC",
+      "descripcion": "Kane letal en el área y Bellingham controlando el mediocampo con clase."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Portugal",
+      "detalle": "3 ganados | 9-4 GF/GC",
+      "descripcion": "Juego directo y vertical; Bruno Fernandes y Leão desatan el ataque."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Alemania",
+      "detalle": "2 ganados | 6-4 GF/GC",
+      "descripcion": "Presión alta y fútbol asociado; Musiala y Wirtz crean peligro constante."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Marruecos",
+      "detalle": "2 ganados | 4-1 GF/GC",
+      "descripcion": "Defensa férrea y contragolpe letal; la mejor sorpresa africana de la historia."
+    }
+  ],
+  "dato_extra": "España promedia el 72% de posesión, la cifra más alta de cualquier selección en esta fase del Mundial."
+}
