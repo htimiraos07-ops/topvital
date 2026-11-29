@@ -1,0 +1,69 @@
+{
+  "titulo": "⚽ 10 datos del Mundial 2026 que casi nadie conoce",
+  "subtitulo": "El Mundial más loco de la historia esconde récords que parecen inventados… ¿cuántos sabías?",
+  "fecha": "domingo, 29 de noviembre de 2026",
+  "tipo": "curiosidades",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "El Mundial más grande de la historia",
+      "detalle": "48 selecciones · 104 partidos · 8 juegos del campeón",
+      "descripcion": "Casi el doble de partidos que en 2022 (64). Por primera vez habrá dieciseisavos de final y el campeón jugará 8 partidos."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Tres países anfitriones por primera vez",
+      "detalle": "MÉXICO · EE. UU. · CANADÁ",
+      "descripcion": "Es la primera vez que el Mundial se juega en 3 países. Además, México se convierte en el primer TRIPLE anfitrión (1970, 1986 y 2026)."
+    },
+    {
+      "posicion": 3,
+      "nombre": "El estadio con más Mundiales",
+      "detalle": "Estadio Azteca · 3 Mundiales",
+      "descripcion": "1970, 1986 y 2026: el único estadio con 3 Mundiales. Allí Maradona marcó en 1986 la «Mano de Dios» y el «Gol del Siglo»."
+    },
+    {
+      "posicion": 4,
+      "nombre": "La final más tardía del calendario",
+      "detalle": "19 de julio · MetLife (Nueva Jersey)",
+      "descripcion": "Ninguna final se había jugado tan avanzado julio: récord del 17 de julio de 1994, superado por 2 días. El Mundial duró 39 días."
+    },
+    {
+      "posicion": 5,
+      "nombre": "El país más diminuto jamás clasificado",
+      "detalle": "Curazao · unos 155.000 habitantes",
+      "descripcion": "Batió el récord de Islandia en 2018 (350.000). Es más pequeño que Boulder (Colorado) y cabe 22 veces en la CDMX."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Haití rompe una sequía de 52 años",
+      "detalle": "52 años · la peor sequía de un regreso",
+      "descripcion": "Volvió tras 1974: ningún equipo había tardado tanto en regresar. Además, Cabo Verde debuta como el país africano más pequeño."
+    },
+    {
+      "posicion": 7,
+      "nombre": "La espera más larga sin faltar",
+      "detalle": "Italia · 60 años · 12 Mundiales seguidos",
+      "descripcion": "Jugó todas las ediciones de 1934 a 2014 y suma 4 títulos. Brasil (22 de 22) y Alemania (20 de 20) nunca han faltado."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Sedes separadas por casi 4.000 km",
+      "detalle": "4 husos horarios · 16 sedes",
+      "descripcion": "La distancia Vancouver–Guadalajara (3.540 km) supera la Moscú–Ekaterimburgo de 2018. Y Canadá debuta como anfitrión."
+    },
+    {
+      "posicion": 9,
+      "nombre": "Un repechaje récord… en México",
+      "detalle": "6 selecciones · 2 plazas · marzo 2026",
+      "descripcion": "El mayor repechaje de la historia se jugó en Guadalajara y Monterrey. Debutaron 3 de sus 6 equipos: Bolivia, RD Congo y Nueva Caledonia."
+    },
+    {
+      "posicion": 10,
+      "nombre": "Los récords más locos, a prueba",
+      "detalle": "13 goles · 16 goles · 11 segundos · 42 años",
+      "descripcion": "Fontaine (1958), Klose (total), Şükür (gol más rápido) y Milla (más veterano). ¿Cayó alguno con 104 partidos? El tiempo lo dirá."
+    }
+  ],
+  "dato_extra": "Dato récord: 16 sedes (11 en EE. UU., 3 en México, 2 en Canadá) es la cifra más alta jamás: 14 en 1982 y 12 en 2002."
+}
