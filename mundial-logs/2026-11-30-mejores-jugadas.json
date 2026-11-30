@@ -1,0 +1,39 @@
+{
+  "titulo": "🌟 TOP 5 Momentazos del Mundial 2026 ¡Hasta Hoy!",
+  "subtitulo": "Goles de ensueño, atajadas imposibles y jugadas que marcaron historia.",
+  "fecha": "lunes, 30 de noviembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol de chilena de Mbappé vs Brasil",
+      "detalle": "Minuto 89, 2-1",
+      "descripcion": "Mbappé recibe en el área, gira y clava una chilena al ángulo; el estadio estalla."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Atajada de Donnarumma a tiro libre de Messi",
+      "detalle": "Minuto 73, 0-0",
+      "descripcion": "Donnarumma vuela y desvía el tiro libre de Messi con la yema de los dedos; pura magia."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugada colectiva de España: 24 pases y gol de Pedri",
+      "detalle": "Minuto 58, 3-0",
+      "descripcion": "España hilvana 24 toques, rompe la defensa y Pedri define con sutileza al palo largo."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Gol olímpico de Alphonso Davies vs Alemania",
+      "detalle": "Minuto 12, 1-0",
+      "descripcion": "Davies lanza el córner directo al arco; el balón se cuela sin tocar a nadie."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Celebración viral de Japón tras vencer a Croacia",
+      "detalle": "Minuto 90+3, 2-1",
+      "descripcion": "El equipo forma un 'arcoíris humano' y baila al ritmo de taiko; el mundo aplaude."
+    }
+  ],
+  "dato_extra": "Este Mundial ya supera los 2.500 millones de espectadores acumulados, rompiendo el récord de 2018."
+}
