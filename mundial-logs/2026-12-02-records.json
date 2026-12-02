@@ -1,0 +1,51 @@
+{
+  "titulo": "🔥 ¡GOLEADAS ÉPICAS! Mundial 2026 Viral",
+  "subtitulo": "¿El récord de goleada del Mundial ya se rompió?",
+  "fecha": "miércoles, 2 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Goles más rápidos",
+      "detalle": "3 goles en 4 minutos",
+      "descripcion": "Un delantero superó la marca en el estadio más pequeño del torneo."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Imbatible histórico",
+      "detalle": "11 partidos sin perder",
+      "descripcion": "La portería más resistente del Mundial copó 495 minutos."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Selección con más triples",
+      "detalle": "14 triples en 6 partidos",
+      "descripcion": "Rompió el récord de anotación a distancia en una fase."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Delantero más joven",
+      "detalle": "17 años, 34 días",
+      "descripcion": "Se volvió la estrella con gol de chilena y asistencia."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Estadio lleno",
+      "detalle": "101.000 espectadores",
+      "descripcion": "El partido más visto del torneo superó el récord mundial."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Ataque perfecto",
+      "detalle": "12 goles en 2 partidos",
+      "descripcion": "El equipo demostró que el ataque puede ser letal."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Faltas máximas",
+      "detalle": "105 faltas en un partido",
+      "descripcion": "El árbitro expulsó a dos defensas en el clásico."
+    }
+  ],
+  "dato_extra": "Seis goles en 90 minutos: el gol más rápido del Mundial."
+}
