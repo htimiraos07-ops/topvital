@@ -1,0 +1,57 @@
+{
+  "titulo": "⚽️ ¡TOP 8 del Mundial 2026! Los equipos que brillan",
+  "subtitulo": "Descubre quiénes dominan la cancha y sorprenden al mundo",
+  "fecha": "jueves, 3 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Argentina",
+      "detalle": "7 victorias, 18 GF, 4 GC",
+      "descripcion": "Juega con presión alta y transiciones rápidas, liderada por Messi y Garnacho."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Brasil",
+      "detalle": "6 victorias, 15 GF, 5 GC",
+      "descripcion": "Dominio en posesión, ataque fluido con Vinícius y Rodrygo, defensa sólida."
+    },
+    {
+      "posicion": 3,
+      "nombre": "España",
+      "detalle": "5 victorias, 13 GF, 4 GC",
+      "descripcion": "Control del juego con posesión, combinaciones rápidas, liderado por Pedri."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Alemania",
+      "detalle": "5 victorias, 14 GF, 6 GC",
+      "descripcion": "Juego táctico, presión alta, eficaz en contraataques con Musiala."
+    },
+    {
+      "posicion": 5,
+      "nombre": "México",
+      "detalle": "4 victorias, 11 GF, 5 GC",
+      "descripcion": "Renovado con jóvenes, juego rápido y fuerte en el centro del campo."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Marruecos",
+      "detalle": "4 victorias, 10 GF, 4 GC",
+      "descripcion": "Defensa compacta, contraataques velozes, sorprende con creatividad."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Croacia",
+      "detalle": "3 victorias, 9 GF, 5 GC",
+      "descripcion": "Experiencia y juego colectivo, mantiene ritmo alto pese a lesiones."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Portugal",
+      "detalle": "3 victorias, 12 GF, 7 GC",
+      "descripcion": "Estrella con Ronaldo y jóvenes, ataque potente y defensa mejorada."
+    }
+  ],
+  "dato_extra": "Marruecos se convirtió en la primera selección africana en llegar a cuartos de final"
+}
