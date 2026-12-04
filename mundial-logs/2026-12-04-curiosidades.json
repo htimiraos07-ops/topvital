@@ -1,0 +1,69 @@
+{
+  "titulo": "🔥 10 datos secretos del Mundial 2026",
+  "subtitulo": "Lo que nadie te contó del primer Mundial de 48 equipos",
+  "fecha": "viernes, 4 de diciembre de 2026",
+  "tipo": "curiosidades",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "104 partidos en total",
+      "detalle": "104 partidos jugados",
+      "descripcion": "El formato de 48 equipos duplicó los 64 partidos de Catar 2022 y alargó el torneo a 39 días."
+    },
+    {
+      "posicion": 2,
+      "nombre": "México, sede tres veces",
+      "detalle": "3 Mundiales organizados",
+      "descripcion": "Solo México ha albergado la Copa del Mundo en 1970, 1986 y 2026, rompiendo su propio récord."
+    },
+    {
+      "posicion": 3,
+      "nombre": "El gol desde medio campo",
+      "detalle": "62 metros de disparo",
+      "descripcion": "El arquero de Canadá anotó contra Túnez desde su propia área, superando los 58 metros del récord anterior."
+    },
+    {
+      "posicion": 4,
+      "nombre": "El viaje más largo",
+      "detalle": "4,800 km de diferencia",
+      "descripcion": "Australia fue el equipo que más viajó, cubriendo distancias entre Vancouver, Ciudad de México y Miami."
+    },
+    {
+      "posicion": 5,
+      "nombre": "El calor extremo en Dallas",
+      "detalle": "42 °C en el terreno",
+      "descripcion": "El partido en Dallas se jugó a la temperatura más alta de la historia, superando los 38 °C de Brasil 2014."
+    },
+    {
+      "posicion": 6,
+      "nombre": "La camiseta más vendida",
+      "detalle": "3.2 millones de unidades",
+      "descripcion": "La camiseta de Yamal se convirtió en la más vendida de Adidas, superando los récords de Messi en 2022."
+    },
+    {
+      "posicion": 7,
+      "nombre": "El debut más joven",
+      "detalle": "16 años y 114 días",
+      "descripcion": "Un delantero de Costa Rica debutó en fase de grupos, siendo el jugador más joven desde Pelé en 1958."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Más goles en grupos",
+      "detalle": "168 goles en 72 partidos",
+      "descripcion": "Promedio de 2.33 goles por juego, el más alto desde Suecia 1958 gracias al nuevo formato."
+    },
+    {
+      "posicion": 9,
+      "nombre": "El VAR más rápido",
+      "detalle": "47 segundos de revisión",
+      "descripcion": "Un penalti entre México y Polonia se confirmó en menos de un minuto, récord de velocidad del VAR."
+    },
+    {
+      "posicion": 10,
+      "nombre": "La final más concurrida",
+      "detalle": "91,563 espectadores",
+      "descripcion": "El partido decisivo en el MetLife Stadium superó la asistencia histórica de un partido en Estados Unidos."
+    }
+  ],
+  "dato_extra": "El Estadio Azteca fue la única sede en albergar partidos de tres Mundiales distintos: 1970, 1986 y 2026."
+}
