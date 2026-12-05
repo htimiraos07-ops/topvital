@@ -1,0 +1,39 @@
+{
+  "titulo": "⚡️ Mundial 2026: Los 5 Momentos que Marcaron Historia",
+  "subtitulo": "¿Te perdiste la emoción? Revive los 5 instantes que dejaron sin aliento al planeta fútbol.",
+  "fecha": "sábado, 5 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol de la Fase de Grupos: Canadá 3 - 2 Francia",
+      "dato principal": "Gol en el 90+5' que clasificó a Canadá",
+      "descripcion": "Remate outside del área que se coló en la escuadra, imposible para el arquero."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Parada Milagrosa: Muslera en Argentina - Alemania",
+      "dato principal": "94% de efectividad en tiros a puerta",
+      "descripcion": "Voló hacia su izquierda para detener un disparo de volea desde fuera del área."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugada Colectiva Maestría: Brasil 4 - 0 España",
+      "dato principal": "12 pases seguidos antes del gol",
+      "descripcion": "Tiki-taka letal terminó con un derechazo cruzado al minuto 82."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Hat-Trick Épico: Mbappé hat-trick en fase eliminatoria",
+      "dato principal": "3 goles en 7 minutos",
+      "descripcion": "Rachas imparables que dejaron sin respuestas a la defensa rival."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Final de Infarto: Goles en los últimos 2 minutos",
+      "dato principal": "2 goles en 180 segundos",
+      "descripcion": "Empate 2-2 que fue a prórroga, la emoción más pura del fútbol."
+    }
+  ],
+  "dato_extra": "Estadísticas oficiales marcan que el Mundial 2026 ya tiene 47 goles, el promedio más alto en historia reciente."
+}
