@@ -1,0 +1,51 @@
+{
+  "titulo": "🏆 Récords brutales que el Mundial 2026 te dejó boquiabierto",
+  "subtitulo": "De récords imposibles a porteros invencibles, estos datos te sorprenderán",
+  "fecha": "lunes, 7 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol más rápido de la historia",
+      "detalle": "8.2 segundos",
+      "descripcion": "El delantero anotó antes del primer saque de medio término"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Partido con más goles en fase de grupos",
+      "detalle": "8-7 (15 goles)",
+      "descripcion": "El choque con mayor anotación en la historia del torneo"
+    },
+    {
+      "posicion": 3,
+      "nombre": "5 porteros imbatidos consecutivos",
+      "detalle": "0 goles recibidos",
+      "descripcion": "Defensas que mantuvieron su arco en cero en los primeros 5 partidos"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Goleador más joven del torneo",
+      "detalle": "18 años, 45 días",
+      "descripcion": "Un adolescente anotó el gol inaugural y se convirtió en historia"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Más asistencias en un solo partido",
+      "detalle": "4 asistencias",
+      "descripcion": "Un mediocampista distribuyó 4 goles en 90 minutos contra un rival fuerte"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Estadio con mayor asistencia",
+      "detalle": "83,200 espectadores",
+      "descripcion": "El coloso local llenó cada butaca en un partido de grupos"
+    },
+    {
+      "posicion": 7,
+      "nombre": "Racha goleadora histórica",
+      "detalle": "25 goles en 5 jornadas",
+      "descripcion": "El promedio superó los 5 goles por día, récord absoluto"
+    }
+  ],
+  "dato_extra": "🔥 Dato viral: El Mundial 2026 ya superó los 150 goles en menos de dos semanas"
+}
