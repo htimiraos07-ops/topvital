@@ -1,0 +1,57 @@
+{
+  "titulo": "⚽ TOP 8: Las selecciones que DOMINAN el Mundial 2026",
+  "subtitulo": "¿Tu favorita está en la élite o se quedó en el camino?",
+  "fecha": "martes, 8 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Argentina",
+      "detalle": "5 PG | 14 GF / 2 GC",
+      "descripcion": "Messi dirige una orquesta letal: presión alta, transiciones veloces y eficacia quirúrgica. Defensa blindada con Romero y Lisandro."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Francia",
+      "detalle": "5 PG | 13 GF / 3 GC",
+      "descripcion": "Mbappé imparable en espacios. Centro del campo físico-técnico con Camavinga y Tchouaméni. Máquina de contraataques."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Brasil",
+      "detalle": "4 PG 1 PE | 15 GF / 4 GC",
+      "descripcion": "Vinícius y Rodrygo desequilibran. Endrick aporta frescura. Alisson seguro. Jogo bonito con pragmatismo europeo."
+    },
+    {
+      "posicion": 4,
+      "nombre": "España",
+      "detalle": "4 PG 1 PE | 11 GF / 2 GC",
+      "descripcion": "Rodri controla el tempo. Lamine Yamal (18) rompe esquemas. Posesión asfixiante y recuperación inmediata tras pérdida."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Alemania",
+      "detalle": "4 PG 1 PE | 12 GF / 5 GC",
+      "descripcion": "Wirtz y Musiala, dupla mágica. Nagelsmann impone intensidad alta. Canteranos sin miedo. Resiliencia germana pura."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Inglaterra",
+      "detalle": "3 PG 2 PE | 10 GF / 3 GC",
+      "descripcion": "Bellingham llega desde segunda línea. Kane define. Southgate por fin suelta las riendas. Solidez defensiva con Stones."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Portugal",
+      "detalle": "4 PG 1 PE | 11 GF / 4 GC",
+      "descripcion": "Vitinha y João Neves oxigenan. Leão y Ramos letales. Martínez organiza un bloque compacto. Cristiano gestiona minutos."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Marruecos",
+      "detalle": "3 PG 2 PE | 8 GF / 3 GC",
+      "descripcion": "Regragui repite fórmula 2022: bloque bajo férreo, salidas relámpago con Hakimi y Ziyech. Sorpresa africana otra vez."
+    }
+  ],
+  "dato_extra": "Primera vez desde 2002 que 3 selecciones sudamericanas alcanzan cuartos de final juntas. ¿Final soñada Argentina-Brasil?"
+}
