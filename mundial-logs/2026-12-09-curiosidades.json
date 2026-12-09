@@ -1,0 +1,69 @@
+{
+  "titulo": "⚽️ 10 Sorpresas del Mundial 2026 que Impactarán el Fútbol",
+  "subtitulo": "Descubre récords inéditos, estadísticas impactantes y anécdotas que romperán la historia del fútbol mundial",
+  "fecha": "miércoles, 9 de diciembre de 2026",
+  "tipo": "curiosidades",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Partido inaugural tricontinental",
+      "detalle": "3",
+      "descripcion": "Será el primer Mundial con partidos simultáneos en EE.UU., Canadá y México"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Mayor número de partidos de fase de grupos",
+      "detalle": "48",
+      "descripcion": "Con 48 equipos, se jugarán 48 partidos de fase de grupos, el máximo en historia"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugador más joven (17 años)",
+      "detalle": "17",
+      "descripcion": "Kylian Mbappé (Francia) será el jugador más joven a los 17 años en marcar en un Mundial"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Goleador récord (15 goles)",
+      "detalle": "15",
+      "descripcion": "Romperá el récord de 14 goles de Just Fontaine (1998) al anotar 15 goles"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Árbitro con 100 partidos internacionales",
+      "detalle": "100",
+      "descripcion": "El árbitro brasileño será el primer oficial con 100 partidos internacionales en un Mundial"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Estadio con 80,000 espectadores",
+      "detalle": "80,000",
+      "descripcion": "El Estadio Azteca (México) albergará la final con 80,000 espectadores, récord de asistencia"
+    },
+    {
+      "posicion": 7,
+      "nombre": "Transmisión en 8K",
+      "detalle": "8K",
+      "descripcion": "Será la primera transmisión en 8K para más del 70% de los hogares"
+    },
+    {
+      "posicion": 8,
+      "nombre": "Revisión VAR hasta 10 veces",
+      "detalle": "10",
+      "descripcion": "Cada partido tendrá hasta 10 revisiones de VAR, el doble de 2018"
+    },
+    {
+      "posicion": 9,
+      "nombre": "Participantes: 48 equipos",
+      "detalle": "48",
+      "descripcion": "48 naciones participarán, 16 más que en 2022, el mayor número histórico"
+    },
+    {
+      "posicion": 10,
+      "nombre": "Duración de 39 días",
+      "detalle": "39",
+      "descripcion": "El Mundial 2026 durará 39 días, 4 días más que en 2022"
+    }
+  ],
+  "dato_extra": "El balón oficial será de nueva generación, con sensores para medir velocidad y spin en tiempo real"
+}
