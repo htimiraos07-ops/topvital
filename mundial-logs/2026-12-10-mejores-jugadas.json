@@ -1,0 +1,39 @@
+{
+  "titulo": "⚽️ Golazo 2026: 5 Momentos que No Puedes Perderte",
+  "subtitulo": "Descubre los goles, paradas y jugadas que definieron el torneo y que debes revivir",
+  "fecha": "jueves, 10 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol de la Final: Messi 112'",
+      "detalle": "Messi marcó el gol de la final con un tiro libre de 112 metros",
+      "descripcion": "Un remate imparable que selló la victoria y el tercer título argentino"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Parada de la Portera: Laporte 90+5'",
+      "detalle": "Laporte detuvo un penal en el minuto 90+5",
+      "descripcion": "Su alcance y reflejo salvaron el empate, manteniendo la ventaja"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugada colectiva: Brasil 3-0 Alemania (min 23')",
+      "detalle": "Brasil armó una jugada de 5 pases que culminó en gol",
+      "descripcion": "Una cadena de toques rápidos que dejó sin opciones a la defensa alemana"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Gol de tirotean: Kylian 45+2'",
+      "detalle": "Kylian anotó desde el punto de penal en el minuto 45+2",
+      "descripcion": "El disparo raso al ángulo inferior dejó al portero sin posibilidades"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Momento viral: Fans cantando 'We Are The Champions'",
+      "detalle": "Los seguidores de Francia corearon el himno tras ganar",
+      "descripcion": "Una ola de emoción que se volvió tendencia global en redes"
+    }
+  ],
+  "dato_extra": "El Mundial 2026 tuvo la mayor cantidad de goles en la historia (127) y el récord de asistencia superó los 3.5 millones"
+}
