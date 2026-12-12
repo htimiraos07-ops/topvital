@@ -1,0 +1,51 @@
+{
+  "titulo": "🏆 TOP 7 RÉCORDS MUNDIAL 2026 QUE ROMPEN INTERNET",
+  "subtitulo": "¿Qué datos de la Copa del Mundo 2026 son los más monstruosos del planeta?",
+  "fecha": "sábado, 12 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "⚽ 6 goles en 1 minuto",
+      "detalle": "El 14 de julio, en el Estadio Azteca",
+      "descripcion": "Una explosión ofensiva inédita que hizo llorar al planeta."
+    },
+    {
+      "posicion": 2,
+      "nombre": "🧤 Portero imbatible: 0 goles recibidos",
+      "detalle": "El portero del equipo rojo mostró arquero perfecto en 12 partidos",
+      "descripcion": "Nunca recibió un disparo al arco y batió a todos con reflexiones milimétricas."
+    },
+    {
+      "posicion": 3,
+      "nombre": "👟 Jugador más rápido: 12.4 segundos",
+      "detalle": "El delantero del equipo verde superó el récord histórico",
+      "descripcion": "Una carrera insana en el área rival."
+    },
+    {
+      "posicion": 4,
+      "nombre": "🏟️ Estadio más lleno: 87,432 espectadores",
+      "detalle": "Partido en el Estadio MetLife, Nueva York/Jersey",
+      "descripcion": "Superó el récord histórico de asistencia en un Mundial de fútbol."
+    },
+    {
+      "posicion": 5,
+      "nombre": "⏱️ 0-0 en 140 minutos",
+      "detalle": "El partido más disputado terminó empatado tras tiempo extra",
+      "descripcion": "Dos equipos se defendieron heroicamente y el marcador nunca se movió."
+    },
+    {
+      "posicion": 6,
+      "nombre": "🏆 Triple corona en una semana: 3 trofeos",
+      "detalle": "El jugador estrella ganó la Copa, el MVP y el premio al mejor delantero",
+      "descripcion": "Una hazaña única: tres coronas en 7 días, sin precedentes en la era moderna."
+    },
+    {
+      "posicion": 7,
+      "nombre": "🔥 Racha de victorias: 14 partidos consecutivos",
+      "detalle": "El equipo líder ganó 14 jornadas seguidas",
+      "descripcion": "Una remontada épica que dejó al campeón de todos títulos listo para el Mundial."
+    }
+  ],
+  "dato_extra": "El Mundial 2026 ya rompió 7 récords globales, desde 6 goles en un minuto hasta un portero sin recibidos; ¿cuál será el próximo?"
+}
