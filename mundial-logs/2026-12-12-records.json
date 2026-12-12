@@ -1,51 +1,51 @@
 {
-  "titulo": "🏆 TOP 7 RÉCORDS MUNDIAL 2026 QUE ROMPEN INTERNET",
-  "subtitulo": "¿Qué datos de la Copa del Mundo 2026 son los más monstruosos del planeta?",
+  "titulo": "🏆 Mundial 2026: 7 Récords que hicieron historia",
+  "subtitulo": "Lo que nadie vio venir en el torneo más loco de la historia",
   "fecha": "sábado, 12 de diciembre de 2026",
   "tipo": "records",
   "items": [
     {
       "posicion": 1,
-      "nombre": "⚽ 6 goles en 1 minuto",
-      "detalle": "El 14 de julio, en el Estadio Azteca",
-      "descripcion": "Una explosión ofensiva inédita que hizo llorar al planeta."
+      "nombre": "Goleada histórica",
+      "detalle": "España 10 - 0 Islas Vírgenes Británicas",
+      "descripcion": "Mayor margen en fase de grupos; Yamal (16) y Gavi firman hat-tricks en 45 min."
     },
     {
       "posicion": 2,
-      "nombre": "🧤 Portero imbatible: 0 goles recibidos",
-      "detalle": "El portero del equipo rojo mostró arquero perfecto en 12 partidos",
-      "descripcion": "Nunca recibió un disparo al arco y batió a todos con reflexiones milimétricas."
+      "nombre": "Portero goleador",
+      "detalle": "Guillermo Ochoa (México) marcó de penalti vs Polonia",
+      "descripcion": "A sus 41 años, 'Memo' se convirtió en el arquero más viejo en anotar en un Mundial."
     },
     {
       "posicion": 3,
-      "nombre": "👟 Jugador más rápido: 12.4 segundos",
-      "detalle": "El delantero del equipo verde superó el récord histórico",
-      "descripcion": "Una carrera insana en el área rival."
+      "nombre": "Final más rápida",
+      "detalle": "Gol a los 23 segundos: Musiala (Alemania) vs Francia",
+      "descripcion": "Robo en presión alta y definición cruzada; récord absoluto en finales."
     },
     {
       "posicion": 4,
-      "nombre": "🏟️ Estadio más lleno: 87,432 espectadores",
-      "detalle": "Partido en el Estadio MetLife, Nueva York/Jersey",
-      "descripcion": "Superó el récord histórico de asistencia en un Mundial de fútbol."
+      "nombre": "Estadio más lleno",
+      "detalle": "Azteca: 87.500 almas en México vs Argentina (semis)",
+      "descripcion": "Superó la marca de 1986; 3.000 fans sin entrada vieron el partido en pantallas exteriores."
     },
     {
       "posicion": 5,
-      "nombre": "⏱️ 0-0 en 140 minutos",
-      "detalle": "El partido más disputado terminó empatado tras tiempo extra",
-      "descripcion": "Dos equipos se defendieron heroicamente y el marcador nunca se movió."
+      "nombre": "Jugador más rápido",
+      "detalle": "Alphonso Davies (Canadá): 37,8 km/h vs EE.UU.",
+      "descripcion": "Rompe el registro de Haaland 2022; 'El Expreso de Vancouver' dejó a 3 rivales en el suelo."
     },
     {
       "posicion": 6,
-      "nombre": "🏆 Triple corona en una semana: 3 trofeos",
-      "detalle": "El jugador estrella ganó la Copa, el MVP y el premio al mejor delantero",
-      "descripcion": "Una hazaña única: tres coronas en 7 días, sin precedentes en la era moderna."
+      "nombre": "VAR más largo",
+      "detalle": "6 min 42 seg: penalti anulado a Brasil vs Croacia (4tos)",
+      "descripcion": "Revisión milimétrica de mano de Paquetá; el estadio enmudeció y explotó tras la anulación."
     },
     {
       "posicion": 7,
-      "nombre": "🔥 Racha de victorias: 14 partidos consecutivos",
-      "detalle": "El equipo líder ganó 14 jornadas seguidas",
-      "descripcion": "Una remontada épica que dejó al campeón de todos títulos listo para el Mundial."
+      "nombre": "Debut soñado",
+      "detalle": "Endrick (Brasil, 17 años): hat-trick en 19 min vs Nueva Zelanda",
+      "descripcion": "Más joven en marcar triplete en Mundial; entró al 71' y cambió el 1-0 por 4-0."
     }
   ],
-  "dato_extra": "El Mundial 2026 ya rompió 7 récords globales, desde 6 goles en un minuto hasta un portero sin recibidos; ¿cuál será el próximo?"
+  "dato_extra": "🤯 El balón oficial 'Unity' viajó 12.000 km en avión entre sedes EE.UU.-México-Canadá... ¡y nunca perdió presión!"
 }
