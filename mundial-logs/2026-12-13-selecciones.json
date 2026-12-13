@@ -1,0 +1,57 @@
+{
+  "titulo": "🏆 TOP 8 Mundial 2026: ¿Quién domina en diciembre?",
+  "subtitulo": "Las selecciones que arrasan en la fase final invernal histórica",
+  "fecha": "domingo, 13 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Argentina",
+      "detalle": "6V 0E 0D | 16-2 GF/GC",
+      "descripcion": "Máquina perfecta: presión alta, rotaciones de Álvarez y Lautaro, Messi gestor en 3/4. Cero fisuras defensivas."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Francia",
+      "detalle": "5V 1E 0D | 18-4 GF/GC",
+      "descripcion": "Mbappé imparable en transición. Camavinga y Tchouaméni dominan el centro. Goles por todos los flancos."
+    },
+    {
+      "posicion": 3,
+      "nombre": "España",
+      "detalle": "5V 1E 0D | 14-3 GF/GC",
+      "descripcion": "Lamine Yamal y Nico Williams desbordan. Rodri controla el tempo. Posesión asfixiante y finalización clínica."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Brasil",
+      "detalle": "4V 2E 0D | 15-5 GF/GC",
+      "descripcion": "Vinícius y Rodrygo letales. Endrick aporta frescura. Defensa sólida con Bremer y Gabriel. Jogo bonito efectivo."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Inglaterra",
+      "detalle": "4V 1E 1D | 13-6 GF/GC",
+      "descripcion": "Bellingham llega desde segunda línea. Kane referencia. Sistema 3-2-5 en ataque. Físico abrumador en prórrogas."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Alemania",
+      "detalle": "4V 1E 1D | 17-7 GF/GC",
+      "descripcion": "Wirtz y Musiala magia pura. Füllkrug 'Plan B' aéreo. Pressing coordinado de Nagelsmann. Multitud en gradas."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Portugal",
+      "detalle": "4V 2E 0D | 12-3 GF/GC",
+      "descripcion": "Leão y Vitinha estallido. Rubén Dias muro. Roberto Martínez: equilibrio táctico. Cero goles en juego abierto."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Países Bajos",
+      "detalle": "3V 3E 0D | 10-4 GF/GC",
+      "descripcion": "Simons y Gakpo velocidad. Van Dijk líder. Koeman: bloque bajo y contraataque mortal. Especialistas en penaltis."
+    }
+  ],
+  "dato_extra": "Primera vez en la historia: 8 selecciones invictas en cuartos de final. Promedio 2.8 goles/partido, récord goleador."
+}
