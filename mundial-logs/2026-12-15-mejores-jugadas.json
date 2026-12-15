@@ -1,0 +1,39 @@
+{
+  "titulo": "🔥 ¡TOP 5 JUGADAS IMPOSIBLES DEL MUNDIAL 2026! 😱⚽",
+  "subtitulo": "Goles de otro planeta y paradas milagrosas que ya son historia del fútbol.",
+  "fecha": "martes, 15 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "El gol imposible de Lamine Yamal",
+      "detalle": "Minuto 90+3' | Semifinal España 2-1 Francia",
+      "descripcion": "Recortó a tres rivales, la clavó en la escuadra de cabeza... ¡perdón, de zurda imposible! El estadio explotó."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Parada milagrosa de Dibu Martínez",
+      "detalle": "Minuto 119' | Cuartos Argentina vs Brasil",
+      "descripcion": "Volo sobre la línea y sacó con la punta un cabezazo a quemarropa. ¡Argentina sigue viva por él!"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Gol colectivo de México ante USA",
+      "detalle": "18 pases seguidos | Octavos de final",
+      "descripcion": "¡18 pases sin tocar el balón el rival! Terminó en gol del 'Chucky' Lozano ante un Azteca enloquecido."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Volea brutal de Bellingham",
+      "detalle": "45 metros | Inglaterra 1-0 Alemania",
+      "descripcion": "Controló un despeje a 45 metros y soltó una volea que entró por la escuadra. ¡Pura potencia inglesa!"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Remontada épica de Marruecos",
+      "detalle": "2-0 abajo al 78' | Ganó 3-2 a Portugal",
+      "descripcion": "En 12 minutos locos, tres goles con garra marroquí. ¡Celebración histórica en todo el estadio!"
+    }
+  ],
+  "dato_extra": "El gol de Yamal ya tiene 48 millones de reproducciones y es el más visto en la historia de los Mundiales en 24 horas."
+}
