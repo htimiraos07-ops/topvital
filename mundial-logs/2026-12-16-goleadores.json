@@ -1,0 +1,57 @@
+{
+  "titulo": "⚽🔥 GOLEADORES MUNDIAL 2026: ¡Mbappé lidera el top 8!",
+  "subtitulo": "La Bota de Oro se define en semifinales y nadie esperaba a este jugador en el 2° puesto.",
+  "fecha": "miércoles, 16 de diciembre de 2026",
+  "tipo": "goleadores",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Kylian Mbappé (Francia)",
+      "detalle": "9 goles",
+      "descripcion": "A los 27 años ya supera a Cristiano Ronaldo como goleador activo en Mundiales."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Erling Haaland (Noruega)",
+      "detalle": "8 goles",
+      "descripcion": "En su debut mundialista, Haaland marca un gol cada 71 minutos jugados."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Harry Kane (Inglaterra)",
+      "detalle": "7 goles",
+      "descripcion": "Kane llegó a 11 goles en Mundiales y lidera a Inglaterra con racha de 5 partidos seguidos marcando."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Lamine Yamal (España)",
+      "detalle": "6 goles",
+      "descripcion": "Con 19 años, Yamal es el goleador más joven en marcar en unas semifinales mundialistas."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Vinícius Júnior (Brasil)",
+      "detalle": "6 goles",
+      "descripcion": "Vinícius Jr. marcó en los 6 partidos que jugó Brasil hasta semifinales del torneo."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Julián Álvarez (Argentina)",
+      "detalle": "5 goles",
+      "descripcion": "Julián Álvarez suma 12 goles en dos Mundiales y ya igualó a Batistuta con Argentina."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Lionel Messi (Argentina)",
+      "detalle": "5 goles",
+      "descripcion": "Messi, a los 39 años, alcanzó los 14 goles mundialistas y sigue haciendo historia."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Jamal Musiala (Alemania)",
+      "detalle": "5 goles",
+      "descripcion": "Musiala es la gran estrella de Alemania y marcó 3 goles en fase eliminatoria."
+    }
+  ],
+  "dato_extra": "¡Dato histórico! Por primera vez hay un noruego, un español y un alemán entre los 5 máximos goleadores del Mundial."
+}
