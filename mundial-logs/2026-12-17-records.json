@@ -1,0 +1,51 @@
+{
+  "titulo": "🏆 TOP 7: Récords Históricos que DEJÓ el Mundial 2026",
+  "subtitulo": "Del gol más rápido a la final más vista: lo que la historia recordará para siempre",
+  "fecha": "jueves, 17 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol más rápido de la historia",
+      "detalle": "8.2 segundos",
+      "descripcion": "Jude Bellingham (Inglaterra) anotó desde el centro del campo contra Irán tras un error del portero en el saque inicial."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Portero con más minutos imbatido",
+      "detalle": "630 minutos",
+      "descripcion": "Mike Maignan (Francia) no recibió goles desde fase de grupos hasta el minuto 78 de la final; récord absoluto en Copas del Mundo."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugador más rápido registrado",
+      "detalle": "38.6 km/h",
+      "descripcion": "Alphonso Davies (Canadá) superó a Haaland y Mbappé en un contraataque vs México; velocidad GPS oficial FIFA."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Estadio con mayor asistencia media",
+      "detalle": "92,450 espectadores",
+      "descripcion": "AT&T Stadium (Dallas) rompió récords de llenos consecutivos; 7 partidos superando los 90k, incluida la final."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Mayor goleada en fase eliminatoria",
+      "detalle": "7-0 (Brasil vs Arabia Saudita)",
+      "descripcion": "Octavos de final: Vinícius Jr. hizo 'póker' (4 goles) en 32 minutos; mayor paliza en KO desde 1954."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Final con más penaltis atajados",
+      "detalle": "3 de 5 parados",
+      "descripcion": "Maignan (2) y 'Dibu' Martínez (1) convirtieron la tanda en duelo de titanes; Francia ganó 4-2 tras 2-2 en el tiempo extra."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Máximo goleador sub-21 en una edición",
+      "detalle": "6 goles (Lamine Yamal)",
+      "descripcion": "A sus 18 años, el español superó a Pelé (1958) y Ronaldo (1998); MVP del torneo y Bota de Oro compartida con Kane."
+    }
+  ],
+  "dato_extra": "🤯 El Mundial 2026 fue el PRIMERO en la historia donde TODOS los estadios superaron el 95% de ocupación media. ¡El fútbol vive su edad de oro en Norteamérica!"
+}
