@@ -1,0 +1,57 @@
+{
+  "titulo": "🏆 TOP 8 del Mundial 2026: ¿Quién domina?",
+  "subtitulo": "Las selecciones que están escribiendo la historia del torneo en suelo norteamericano.",
+  "fecha": "viernes, 18 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "España",
+      "detalle": "6G | 18 GF / 3 GC",
+      "descripcion": "Control absoluto del balón y presión asfixiante. La Roja no concede espacios ni dudas."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Argentina",
+      "detalle": "6G | 15 GF / 4 GC",
+      "descripcion": "Messi dirige una mezcla de experiencia y juventud. Solidez defensiva y contragolpe letal."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Francia",
+      "detalle": "5G 1E | 14 GF / 5 GC",
+      "descripcion": "Mbappé desequilibra por las bandas. Plantel profundo y físico imponente en cada duelo."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Brasil",
+      "detalle": "5G 1E | 16 GF / 6 GC",
+      "descripcion": "Jogo bonito con velocidad extrema. Vinícius y Rodrygo desbordan por los costados."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Inglaterra",
+      "detalle": "5G 1E | 12 GF / 4 GC",
+      "descripcion": "Dominio aéreo y balón parado letal. Southgate ajusta tácticamente en cada fase."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Marruecos",
+      "detalle": "5G 1E | 10 GF / 3 GC",
+      "descripcion": "Bloque bajo férreo y transiciones veloces. Bono es muro y el equipo cree en el sueño."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Estados Unidos",
+      "detalle": "4G 2E | 11 GF / 5 GC",
+      "descripcion": "Intensidad física y apoyo local. Pulisic lidera a una selección que crece por partido."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Japón",
+      "detalle": "4G 2E | 9 GF / 4 GC",
+      "descripcion": "Toque rápido, disciplina táctica y presión colectiva. Sorprenden a potencias europeas."
+    }
+  ],
+  "dato_extra": "España es la única selección que no ha recibido más de un gol en ningún partido del torneo."
+}
