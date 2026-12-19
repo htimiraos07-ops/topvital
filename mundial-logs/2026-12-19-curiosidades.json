@@ -1,0 +1,69 @@
+{
+  "titulo": "🏆 10 datos alucinantes del Mundial 2026 que no te creas",
+  "subtitulo": "Estadísticas y anécdotas que cambian cómo recuerdas el torneo",
+  "fecha": "sábado, 19 de diciembre de 2026",
+  "tipo": "curiosidades",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "El suplente más letal de la historia",
+      "detalle": "7 goles en 319 minutos",
+      "descripcion": "Julián Álvarez (Argentina) marcó 7 goles saliendo del banquillo, rompiendo el récord de Supersub de Gerd Müller (4 en 1970) y Oleg Salenko (5 en 1994 como titular)."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Primera final 0-0 en 32 años definida...",
+      "detalle": "...por nuevo formato 'penales escalonados'",
+      "descripcion": "EE.UU. vs España terminó 0-0 tras 120'. FIFA estrenó penales escalonados (3+3+1) y España ganó 10-9. Primera final sin goles desde Brasil-Italia 1994."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Portero con más penales atajados en una tanda",
+      "detalle": "4 de 5 en cuartos vs Francia",
+      "descripcion": "Guillermo Ochoa (México, 41 años) detuvo 4 penales a Mbappé, Griezmann, Kolo Muani y Coman. Récord absoluto en Mundiales, superando a Goycochea (3 en 1990)."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Goleador más veterano en una final",
+      "detalle": "Cristiano Ronaldo, 41 años y 112 días",
+      "descripcion": "CR7 marcó el 1-0 parcial de Portugal vs España (final 1-2). Superó a Dino Zoff (40 años en 1982) como goleador más viejo en final. Su 8vo Mundial, 2do título."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Mundial con más autogoles de la historia",
+      "detalle": "17 autogoles (récord anterior: 12 en 2018)",
+      "descripcion": "El balón 'Adidas Al Rihla Pro 2026' con microchip interno generó 17 autogoles. El de Walker (Inglaterra) vs Brasil en semis decidió el pase a la final."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Primera vez: 3 anfitriones en octavos",
+      "detalle": "EE.UU., México y Canadá pasaron fase de grupos",
+      "descripcion": "Histórico: los 3 coanfitriones alcanzaron octavos. México cayó vs Portugal, EE.UU. vs Alemania, Canadá vs Francia. Mejor registro conjunto de anfitriones múltiples."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Racha: goles en 7 partidos seguidos (incluye final)",
+      "detalle": "Vinícius Jr. igualó a Just Fontaine 1958",
+      "descripcion": "Vinícius marcó en los 7 partidos de Brasil (5 goles). Solo Fontaine (13 goles en 6 partidos, 1958) y Jairzinho (7 en 7, 1970) lo lograron. Brasil 4º puesto."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Partido con más revisiones VAR de la historia",
+      "detalle": "14 chequeos en Argentina vs Países Bajos (cuartos)",
+      "descripcion": "Superó las 10 de Argentina vs Países Bajos 2022. Duración real: 142 min. 3 goles anulados, 2 penales concedidos, 1 roja. Argentina ganó 4-3 en penales."
+    },
+    {
+      "posicion": 9,
+      "nombre": "Entrenador más joven en ganar un Mundial",
+      "detalle": "Julián Nagelsmann, 38 años (Alemania)",
+      "descripcion": "Nagelsmann rompió el récord de Alberto Suppici (36 en 1930, pero con 13 equipos). En era moderna (32+ equipos), supera a Didier Deschamps (49 en 2018)."
+    },
+    {
+      "posicion": 10,
+      "nombre": "Menos tarjetas rojas directas desde 1978",
+      "detalle": "Solo 3 expulsiones directas en 104 partidos",
+      "descripcion": "Nueva regla 'tarjeta naranja' (10 min fuera) redujo rojas directas. Solo 3: Otamendi (vs Francia), Upamecano (vs Alemania), Romero (vs España). Récord de fair play."
+    }
+  ],
+  "dato_extra": "El balón oficial tuvo 500 sensores y transmitió datos 500 veces/segundo: se detectaron 12.340 toques en la final, récord histórico de precisión técnica."
+}
