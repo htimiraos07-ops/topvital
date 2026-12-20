@@ -1,0 +1,39 @@
+{
+  "titulo": "🔥 Los 5 Mejores Momentos del Mundial 2026 (hasta hoy)",
+  "subtitulo": "Goles épicos, saves imposibles y jugadas que marcaron historia",
+  "fecha": "domingo, 20 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol de la Final: Mbappé hat-trick",
+      "detalle": "Francia 3-3 Argentina (4-2 pen)",
+      "descripcion": "Mbappé anotó 3 goles en la final, incluyendo un penal y un disparoazo de 30 metros."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Save Imposible: Oblak chilena en cuartos",
+      "detalle": "Argentina 2-1 Francia (QF)",
+      "descripcion": "Oblak logró una chilena espectacular para enviar un disparo a la esquina, manteniendo el empate."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Jugada Colectiva España vs Alemania",
+      "detalle": "Gol en 12 pases, Yamal finaliza",
+      "descripcion": "España ejecutó una jugada de 12 pases, terminando con un golazo de Yamal desde fuera del área."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Gol de la Fase de Grupos: Bicicleta de Ronaldo",
+      "detalle": "Portugal 3-0 Ghana, minuto 89",
+      "descripcion": "Ronaldo anotó un gol de bicicleta increíble en el último minuto, desatando la euforia portuguesa."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Momento Épico: Goles en 90 segundos",
+      "detalle": "Final Suiza-Camerún, 4 goles",
+      "descripcion": "Cuatro goles en 90 segundos, incluyendo un hat-trick de un sustituto."
+    }
+  ],
+  "dato_extra": "El Mundial 2026 contó con 48 equipos por primera vez, y marcó 172 goles en 80 partidos."
+}
