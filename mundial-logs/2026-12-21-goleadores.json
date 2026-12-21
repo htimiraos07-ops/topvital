@@ -1,0 +1,57 @@
+{
+  "titulo": "🔥 Goleadores del Mundial 2026: Top 8 Final",
+  "subtitulo": "¿Quién se llevó la Bota de Oro tras la final en Nueva York?",
+  "fecha": "lunes, 21 de diciembre de 2026",
+  "tipo": "goleadores",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Kylian Mbappé",
+      "detalle": "Francia · 7 goles",
+      "descripcion": "Se convirtió en el segundo jugador en ganar dos Botas de Oro Mundiales."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Julián Álvarez",
+      "detalle": "Argentina · 6 goles",
+      "descripcion": "Marcó en 6 partidos distintos, un récord para un argentino en una sola edición."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Vinícius Júnior",
+      "detalle": "Brasil · 6 goles",
+      "descripcion": "Líder de asistencias y goles de Brasil; jugó los 7 partidos como titular."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Jude Bellingham",
+      "detalle": "Inglaterra · 5 goles",
+      "descripcion": "Anotó el gol del empate en el minuto 90 contra Alemania en octavos."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Lautaro Martínez",
+      "detalle": "Argentina · 5 goles",
+      "descripcion": "Compartió podio con su compañero Julián Álvarez en la Selección campeona."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Marcus Rashford",
+      "detalle": "Inglaterra · 5 goles",
+      "descripcion": "Todos sus goles fueron anotados como suplente entrando desde el banco."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Christian Pulisic",
+      "detalle": "Estados Unidos · 4 goles",
+      "descripcion": "Máximo goleador histórico de USA en una sola Copa del Mundo."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Hirving Lozano",
+      "detalle": "México · 4 goles",
+      "descripcion": "Anotó en el partido inaugural del torneo en el Estadio Azteca."
+    }
+  ],
+  "dato_extra": "Argentina se coronó campeona y colocó a dos jugadores en el top 5 de goleadores."
+}
