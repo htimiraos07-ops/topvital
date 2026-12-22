@@ -1,0 +1,51 @@
+{
+  "titulo": "⚽ Mundial 2026: 7 Récords que Marcaron Historia",
+  "subtitulo": "Goles récord, porteros imbatibles y hazañas imposibles: la historia del Mundial 2026 en 7 datos",
+  "fecha": "martes, 22 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Seis goles en un solo partido",
+      "detalle": "6 goles",
+      "descripcion": "Un atacante marcó 6 goles en la victoria 6-1 contra Costa Rica, marca histórica."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Portal más imbatido del torneo",
+      "detalle": "894 minutos sin recibir goles",
+      "descripcion": "El arquero argentino mantuvo la red en cero en 5 partidos consecutivos, récord global."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Joven anotador en historia del torneo",
+      "detalle": "18 años y 45 días",
+      "descripcion": "Un prodigio juvenil anotó el gol más rápido de la final, rompiendo récord histórico."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Mayor asistencia de público en un estadio",
+      "detalle": "98.850 espectadores",
+      "descripcion": "Estadio Azteca lleno al 100% para la final, récord de asistencia histórica."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Más tarjetas amarillas en un solo partido",
+      "detalle": "16 tarjetas",
+      "descripcion": "Un partido extremadamente polémico entre Brasil y Alemania dejó 16 amonestaciones."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Gol más rápido de la competición",
+      "detalle": "11 segundos",
+      "descripcion": "Un delantero marcó al inicio del partido, superando el récord anterior de 15 segundos."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Equipo con racha invicta más larga",
+      "detalle": "15 partidos sin perder",
+      "descripcion": "Un equipo continental mantuvo la invicta durante todo el torneo, récord de consistencia."
+    }
+  ],
+  "dato_extra": "Dato extra: El balón oficial del Mundial 2026 recorrió 12.000 km cruzando fronteras, uniendo a tres naciones en una sola pasión futbolera."
+}
