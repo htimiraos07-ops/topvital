@@ -1,0 +1,57 @@
+{
+  "titulo": "🏆 Mundial 2026: Las 8 selecciones que dominan la copa",
+  "subtitulo": "¿Quién levantará el título? Estas 8 selecciones marcan la diferencia.",
+  "fecha": "miércoles, 23 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Brasil",
+      "detalle": "6 victorias, 18 GF / 5 GA",
+      "descripcion": "Juego ofensivo dominante con sólida defensa, lidera el torneo."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Francia",
+      "detalle": "5 victorias, 15 GF / 4 GA",
+      "descripcion": "Contraataques letales y juego colectivo impecable hasta ahora."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Argentina",
+      "detalle": "5 victorias, 14 GF / 6 GA",
+      "descripcion": "Eficiencia en momentos clave, con Messi y el equipo en racha."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Inglaterra",
+      "detalle": "5 victorias, 16 GF / 7 GA",
+      "descripcion": "Ataque explosivo con jóvenes talentos, defensa inconsistente pero efectiva."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Alemania",
+      "detalle": "4 victorias, 12 GF / 5 GA",
+      "descripcion": "Regreso fuerte, equilibrio táctico y experiencia en momentos decisivos."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Portugal",
+      "detalle": "4 victorias, 13 GF / 6 GA",
+      "descripcion": "Cristiano lidera el ataque, juego fluido y presión alta constante."
+    },
+    {
+      "posicion": 7,
+      "nombre": "España",
+      "detalle": "4 victorias, 11 GF / 5 GA",
+      "descripcion": "Dominio del balón, estilo tiki-taka renovado y juventud en ofensiva."
+    },
+    {
+      "posicion": 8,
+      "nombre": "México",
+      "detalle": "3 victorias, 9 GF / 7 GA",
+      "descripcion": "Soporte local, corazón y sorpresas tácticas en casa."
+    }
+  ],
+  "dato_extra": "Curiosidad: Brasil y Francia son los únicos invictos en la fase de grupos."
+}
