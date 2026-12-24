@@ -1,0 +1,69 @@
+{
+  "titulo": "🤯 TOP 10 datos ocultos del Mundial 2026",
+  "subtitulo": "Estadísticas, récords y anécdotas que nadie te contó de la Copa del Mundo 2026",
+  "fecha": "jueves, 24 de diciembre de 2026",
+  "tipo": "curiosidades",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Primer Mundial de 48 equipos",
+      "detalle": "104 partidos totales",
+      "descripcion": "Se duplicó casi la cantidad de juegos respecto a 2022, pasando de 64 a 104 partidos."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Partido con más juego efectivo",
+      "detalle": "112 minutos activos",
+      "descripcion": "España vs Marruecos en octavos registró 112 minutos de balón en juego, récord histórico."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Primer gol de un portero",
+      "detalle": "Arquero de Canadá",
+      "descripcion": "El portero canadiense anotó de cabeza en el minuto 95 contra Túnez, hecho inédito en Copas."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Camiseta más vendida",
+      "detalle": "3.2 millones de unidades",
+      "descripcion": "La playera de la selección de México lideró las ventas mundiales, superando a Brasil y Argentina."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Estadio a mayor altitud",
+      "detalle": "1,566 msnm en Guadalajara",
+      "descripcion": "El Estadio Akron fue la sede más alta, afectando el rendimiento físico de selecciones europeas."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Menos expulsiones en la historia",
+      "detalle": "0.12 rojas por partido",
+      "descripcion": "La nueva tarjeta naranja de advertencia redujo las rojas un 40% respecto a ediciones anteriores."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Tanda de penales más larga",
+      "detalle": "12 lanzamientos en semis",
+      "descripcion": "Argentina vs Países Bajos definió su finalista con 12 penales, la tanda más extensa en semifinales."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Jugador más joven en debutar",
+      "detalle": "16 años y 118 días",
+      "descripcion": "Un futbolista de Costa Rica jugó su primer Mundial con 16 años, rompiendo el récord de 1982."
+    },
+    {
+      "posicion": 9,
+      "nombre": "Récord de asistencia en grupos",
+      "detalle": "93,412 espectadores",
+      "descripcion": "EE. UU. vs México en el Estadio Azteca tuvo la mayor concurrencia para una fase de grupos."
+    },
+    {
+      "posicion": 10,
+      "nombre": "Árbitro con más partidos",
+      "detalle": "6 partidos dirigidos",
+      "descripcion": "Daniele Orsato dirigió 6 encuentros, incluida la final, marca histórica para un solo árbitro en un Mundial."
+    }
+  ],
+  "dato_extra": "El balón oficial del Mundial 2026 contenía un chip que enviaba datos de posición en tiempo real a los árbitros."
+}
