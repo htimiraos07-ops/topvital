@@ -1,0 +1,39 @@
+{
+  "titulo": "⚽️ Golazo de la Final: ¡Argentina arrasa en el último minuto!",
+  "subtitulo": "Los goles que marcaron la gloria del Mundial 2026 y el momento que todos comentan",
+  "fecha": "viernes, 25 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Gol de la final - Messi 112'",
+      "detalle": "Messi marcó el gol de la victoria en el minuto 112, sellando el 3-2 contra Francia",
+      "descripcion": "Messi anotó el gol del triunfo en el minuto 112, cerrando la final 3-2 contra Francia"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Parada de Oblak en cuartos",
+      "detalle": "Oblak detuvo el penalti de Mbappé en el minuto 87, manteniendo el 1-0",
+      "descripcion": "En los cuartos, Oblak realizó una atajada espectacular que preservó el cero y llevó a España a la semifinal"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Gol de Neymar en contra de Corea",
+      "detalle": "Neymar recibió pase de Vinícius y definió con zurda al minuto 23",
+      "descripcion": "Neymar combinó con Vinícius Jr. para abrir el marcador contra Corea, mostrando la magia brasileña"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Cabezazo de Mbappé en octavos",
+      "detalle": "Mbappé marcó el gol del empate en el 68' con una excelente jugada colectiva",
+      "descripcion": "En los octavos, Mbappé conectó un cabezazo potente tras una gran asistencia de Griezmann, igualando 2-2 contra Marruecos"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Parada de Alisson en el minuto 119",
+      "detalle": "Alisson salvó el penalti de Messi en el 119', manteniendo el empate",
+      "descripcion": "Alisson realizó una atajada milagrosa en el minuto 119, evitando el gol de Messi y forzando la tanda de penales"
+    }
+  ],
+  "dato_extra": "El Mundial 2026 tuvo la mayor cantidad de goles en la historia: 178 goles en 103 partidos, superando a Corea del Sur 2018"
+}
