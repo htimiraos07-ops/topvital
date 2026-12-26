@@ -1,0 +1,57 @@
+{
+  "titulo": "🏆 Bota de Oro 2026: Los Reyes del Gol",
+  "subtitulo": "¿Quién levantará la bota de oro en EE.UU., México y Canadá?",
+  "fecha": "sábado, 26 de diciembre de 2026",
+  "tipo": "goleadores",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Kylian Mbappé",
+      "detalle": "8 goles",
+      "descripcion": "Líder histórico de goles en una sola edición del Mundial 2026 con Francia"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Erling Haaland",
+      "detalle": "7 goles",
+      "descripcion": "Noruega logra su mejor marca histórica en fases finales"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Lionel Messi",
+      "detalle": "6 goles",
+      "descripcion": "Capitán argentino que levanta el trofeo en su último mundial"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Bukayo Saka",
+      "detalle": "5 goles",
+      "descripcion": "Joven máximo goleador inglés en fases eliminatorias"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Vinícius Júnior",
+      "detalle": "5 goles",
+      "descripcion": "Brasil suma goles en todas las fases, récord de velocidad"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Cody Gakpo",
+      "detalle": "4 goles",
+      "descripcion": "Sorprendente goleador naranja en semifinales"
+    },
+    {
+      "posicion": 7,
+      "nombre": "Kevin De Bruyne",
+      "detalle": "3 goles",
+      "descripcion": "Bélgica termina tercero; el belga aporte gol y asistencias"
+    },
+    {
+      "posicion": 8,
+      "nombre": "Takefusa Kubo",
+      "detalle": "3 goles",
+      "descripcion": "Japón marca gol en fase de grupos y ronda de 16"
+    }
+  ],
+  "dato_extra": "Francia y Argentina dominan el ranking, pero Mbappé alcanza los 8 goles sin penalties, mientras Messi los convierte todos desde los 12"
+}
