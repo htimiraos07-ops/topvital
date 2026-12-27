@@ -1,0 +1,51 @@
+{
+  "titulo": "🚀 Los Récords Impactantes del Mundial 2026",
+  "subtitulo": "Desde goles de loca hasta porteros imbatibles, la historia se escribió en 2026",
+  "fecha": "domingo, 27 de diciembre de 2026",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Récord de Goles en un Partido",
+      "detalle": "8 goles en un solo encuentro",
+      "descripcion": "El partido más ofensivo de la historia, con 8 anotaciones en 90 minutos"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Portero Más Tiempo Imbatido",
+      "detalle": "1620 minutos sin recibir gol",
+      "descripcion": "El arquero mantuvo su arco en cero durante 6 partidos consecutivos"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Gol Más Rápido de la Historia",
+      "detalle": "11 segundos tras el saque inicial",
+      "descripcion": "Un delantero sorprendió al portero antes de que la defensa se organizara"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Estadio con Mayor Ocupación",
+      "detalle": "98210 espectadores en la final",
+      "descripcion": "El estadio colmado por capacidad total en la gran final del torneo expandido"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Joven Goleador del Torneo",
+      "detalle": "18 años y 52 días al anotar",
+      "descripcion": "Un adolescente hizo historia al convertirse en el máximo artillero joven"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Más Asistencias en un Mundial",
+      "detalle": "9 asistencias en 8 partidos",
+      "descripcion": "El creativo batió el récord de pases gol en una sola edición"
+    },
+    {
+      "posicion": 7,
+      "nombre": "Mayor Vuelta Olímpica Inesperada",
+      "detalle": "Equipo de octavos llegó a la final",
+      "descripcion": "Un sorprendente debutante ganó todos los partidos de eliminación directa"
+    }
+  ],
+  "dato_extra": "🌟 Dato extra: El Mundial 2026 introdujo 48 equipos, revolucionando la historia y los récords globales"
+}
