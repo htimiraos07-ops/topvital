@@ -1,0 +1,57 @@
+{
+  "titulo": "🔥 Top 8 Selecciones del Mundial 2026",
+  "subtitulo": "Los 8 equipos que mejor están disputando el torneo",
+  "fecha": "lunes, 28 de diciembre de 2026",
+  "tipo": "selecciones",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Argentina",
+      "detalle": "3 victorias · 18-4",
+      "descripcion": "Control del medio campo y definición fina; líder del torneo."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Brazil",
+      "detalle": "3 victorias · 16-5",
+      "descripcion": "Juego ofensivo fluido, presión alta y golazos constantes."
+    },
+    {
+      "posicion": 3,
+      "nombre": "France",
+      "detalle": "2 victorias · 14-6",
+      "descripcion": "Fuerza en defensa y transiciones rápidas; pulso ofensivo."
+    },
+    {
+      "posicion": 4,
+      "nombre": "England",
+      "detalle": "2 victorias · 13-7",
+      "descripcion": "Solidez defensiva, contraataques letales y orden en el medio."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Spain",
+      "detalle": "2 victorias · 12-8",
+      "descripcion": "Tecnica posicional, presión alta tras pérdida y eficacia."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Germany",
+      "detalle": "1 victoria · 10-7",
+      "descripcion": "Eficiencia en transiciones, juego directo y resiliencia."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Portugal",
+      "detalle": "1 victoria · 9-8",
+      "descripcion": "Disciplina tática, juego de posicionamiento y experiencia."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Netherlands",
+      "detalle": "1 victoria · 8-8",
+      "descripcion": "Juego de espaciado, presión tras pérdida y remates de ruptura."
+    }
+  ],
+  "dato_extra": "El campeón del Mundial 2026 tiene el mejor ataque del torneo, con más de 18 goles."
+}
