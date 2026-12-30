@@ -1,0 +1,39 @@
+{
+  "titulo": "🔥 TOP 5: Jugadas Inolvidables del Mundial 2026",
+  "subtitulo": "Goles de locura, paradas de otro mundo y la jugada que detuvo el tiempo",
+  "fecha": "miércoles, 30 de diciembre de 2026",
+  "tipo": "mejores-jugadas",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Chilena de Mbappé en la final",
+      "detalle": "Minuto 119, 2-2",
+      "descripcion": "Mbappé clavó una chilena imposible en el minuto 119 de la final; el estadio estalló y Francia rozó el título."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Parada de Courtois a penal de Messi",
+      "detalle": "Minuto 102, cuartos de final",
+      "descripcion": "Courtois adivinó el penal de Messi y envió el balón al corner; Bélgica sobrevivió y Argentina quedó al borde."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Juego colectivo de Japón contra Brasil",
+      "detalle": "17 pases antes del gol",
+      "descripcion": "Japón tejió 17 pases sin tocar el suelo hasta el gol de Kubo; Brasil quedó inmóvil y el mundo aplaudió la síntesis."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Parada de Bono en la tanda de penales",
+      "detalle": "3 atajadas consecutivas",
+      "descripcion": "Bono detuvo 3 penales seguidos contra España y llevó a Marruecos a la semifinal; el arquero se volvió leyenda."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Gol de volea de Jude Bellingham",
+      "detalle": "Minuto 93, octavos de final",
+      "descripcion": "Bellingham conectó una volea desde fuera del área en el minuto 93; Inglaterra remontó y envió a casa a los favoritos."
+    }
+  ],
+  "dato_extra": "El Mundial 2026 tuvo el promedio de goles más alto de la historia: 3.2 por partido, superando a Brasil 2014."
+}
