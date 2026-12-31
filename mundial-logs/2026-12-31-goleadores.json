@@ -1,0 +1,57 @@
+{
+  "titulo": "🔥 ¡HISTÓRICOS! Los 8 reyes del gol en el Mundial 2026",
+  "subtitulo": "¿Quién se llevó la Bota de Oro en el torneo más grande de la historia?",
+  "fecha": "jueves, 31 de diciembre de 2026",
+  "tipo": "goleadores",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Kylian Mbappé",
+      "detalle": "8 goles",
+      "descripcion": "Consolidado como el máximo goleador de los mundiales modernos tras una actuación legendaria en la final."
+    },
+    {
+      "posicion": 2,
+      "nombre": "Erling Haaland",
+      "detalle": "7 goles",
+      "descripcion": "El vikingo no tuvo piedad en Norteamérica, rompiendo récords de efectividad en el área."
+    },
+    {
+      "posicion": 3,
+      "nombre": "Vinícius Júnior",
+      "detalle": "6 goles",
+      "descripcion": "Lideró la ofensiva de Brasil con desbordes eléctricos y goles decisivos en octavos y cuartos."
+    },
+    {
+      "posicion": 4,
+      "nombre": "Julián Álvarez",
+      "detalle": "5 goles",
+      "descripcion": "El motor de la albiceleste fue clave con goles de oportunismo en momentos de máxima tensión."
+    },
+    {
+      "posicion": 5,
+      "nombre": "Lamine Yamal",
+      "detalle": "5 goles",
+      "descripcion": "La joven estrella española sorprendió al mundo con su madurez y goles de larga distancia."
+    },
+    {
+      "posicion": 6,
+      "nombre": "Harry Kane",
+      "detalle": "4 goles",
+      "descripcion": "El capitán inglés demostró su clase con goles de tiro libre que dejaron mudos a los estadios."
+    },
+    {
+      "posicion": 7,
+      "nombre": "Mohamed Salah",
+      "detalle": "4 goles",
+      "descripcion": "El faraón egipcio cargó con el peso de su selección con goles de técnica individual pura."
+    },
+    {
+      "posicion": 8,
+      "nombre": "Lautaro Martínez",
+      "detalle": "4 goles",
+      "descripcion": "El 'Toro' fue letal en el área, marcando goles cruciales para la clasificación argentina."
+    }
+  ],
+  "dato_extra": "¡Increíble! El promedio de goles por partido en este Mundial 2026 fue el más alto desde Brasil 2014. ⚽📈"
+}
