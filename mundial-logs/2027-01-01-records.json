@@ -1,0 +1,51 @@
+{
+  "titulo": "🏆 7 RÉCORDS HISTÓRICOS que rompió el Mundial 2026",
+  "subtitulo": "La Copa del Mundo de las 3 naciones dejó números imposibles de creer",
+  "fecha": "viernes, 1 de enero de 2027",
+  "tipo": "records",
+  "items": [
+    {
+      "posicion": 1,
+      "nombre": "Final con más goles de la historia",
+      "detalle": "5-4 (9 goles totales)",
+      "descripcion": "EE.UU. vs Brasil en el MetLife: 120 minutos de locura, 3 penaltis fallados y gol de oro en el 119' de Endrick"
+    },
+    {
+      "posicion": 2,
+      "nombre": "Portero con más minutos imbatido",
+      "detalle": "720 minutos (Mike Maignan)",
+      "descripcion": "Francia no encajó en 8 partidos; Maignan paró 2 penaltis en cuartos y recibió su primer gol en la final"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Estadio con mayor asistencia media",
+      "detalle": "AT&T Stadium (Arlington): 92.543",
+      "descripcion": "El 'Jerry World' rompió su récord NFL 8 veces; la final 3er puesto superó los 100k con gradas supletorias"
+    },
+    {
+      "posicion": 4,
+      "nombre": "Jugador más rápido registrado (FIFA)",
+      "detalle": "38,2 km/h (Alphonso Davies)",
+      "descripcion": "En el Canadá vs Marruecos (fase grupos), Davies superó a Haaland y Mbappé en el sprint más rápido ever"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Mayor goleada en fase eliminatoria",
+      "detalle": "España 7-0 Arabia Saudí (Octavos)",
+      "descripcion": "Lamine Yamal (18 años) hizo hat-trick + 2 asistencias; récord de margen en KO desde Alemania 7-1 Brasil"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Selección con más penaltis a favor",
+      "detalle": "Argentina: 6 penaltis (5 marcados)",
+      "descripcion": "El VAR concedió 4 en área rival; Messi falló uno vs México pero Julián Álvarez anotó los 2 de la semi"
+    },
+    {
+      "posicion": 7,
+      "nombre": "Entrenador más joven en ganar",
+      "detalle": "Julián Nagelsmann (38 años, 11 meses)",
+      "descripcion": "Alemania campeona con sistema 3-4-2-1 fluido; Wirtz y Musiala 'total football' moderno; Klinsmann lloró en palco"
+    }
+  ],
+  "dato_extra": "💰 El Mundial 2026 generó $14.200M en ingresos FIFA (+42% vs Qatar 2022), el 68% vino de derechos TV en EE.UU. ¡El fútbol 'soccer' ya es deporte #1 en ingresos allí!"
+}
